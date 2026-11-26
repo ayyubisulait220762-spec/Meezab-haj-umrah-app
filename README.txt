@@ -1,3 +1,5 @@
+VERSION 67 (27 Nov 2026) - Full test round: rotating logo now 2 light images (no video, logo-spin.mp4 removed; new logo-centre.webp + logo-ring.webp) so the opening screen is smooth; lite mode on weak phones (heavy glow/shine effects pause, good phones keep all); works on older phones (iOS 12+, Chrome 64+); Install button fades while scrolling and no longer covers buttons. Cache meezab-v68.
+
 VERSION 66 (26 Nov 2026) - Rotating Meezab logo (outer ring turns): big on the opening screen, small in the Home header and on the Contact card. New file logo-spin.mp4 (420 KB). Still logo shows on slow data/offline. Cache meezab-v67.
 
 VERSION 65 (19 Nov 2026) - Hujjaj reviews: play button on own videos moved to bottom-right like the Instagram tiles. Cache meezab-v66.
