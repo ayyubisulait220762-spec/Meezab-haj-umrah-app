@@ -1478,6 +1478,11 @@ html.sva .svb:not(.go){opacity:0;transform:scale(.5)}
 .mhmu{color:var(--mu);font-size:13px;text-align:center}
 .mhlink{background:none;border:0;color:var(--gold);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:6px}
 .mhtools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+/* v66: rotating logo video (big on the opening screen) */
+video.mzspin{display:block;object-fit:cover;background:#08070A url(logo.webp) center/cover;border-radius:50%;overflow:hidden;pointer-events:none}
+#spl .slogo{width:min(66vw,38vh,300px);height:auto;aspect-ratio:1/1;box-shadow:0 0 0 3px #08070A,0 0 0 5px #D9B44A,0 0 80px #E6C36A77}
+.spx .slogo{width:min(60vw,32vh,270px)}
 </style>
 </head>
 <body>
@@ -1485,7 +1490,7 @@ html.sva .svb:not(.go){opacity:0;transform:scale(.5)}
 
 <div id="spl" role="button" aria-label="Enter the app">
 <img src="splash-meezab.webp" alt="Rain pouring from the golden Meezab-e-Rahmat of the Kaaba" fetchpriority="high" class="spv0"><video id="spvid" muted playsinline loop preload="auto" poster="splash-meezab.webp" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
-<div class="sc"><img class="slogo" src="logo.webp" alt="Meezab E Rahemat" width="156" height="156"><p class="ar" lang="ar" dir="rtl">لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ</p><p class="brand shine" style="margin:0">MEEZAB E RAHEMAT</p><p class="mu" style="margin:0" data-t="tag">Haj · Umrah · Ziyarat Tours</p></div>
+<div class="sc"><video class="slogo mzspin" poster="logo.webp" muted loop playsinline preload="auto" disablepictureinpicture width="512" height="512" role="img" aria-label="Meezab E Rahemat"></video><p class="ar" lang="ar" dir="rtl">لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ</p><p class="brand shine" style="margin:0">MEEZAB E RAHEMAT</p><p class="mu" style="margin:0" data-t="tag">Haj · Umrah · Ziyarat Tours</p></div>
 <span class="tap"><i></i><span data-t="tapen">Tap to enter</span></span>
 </div>
 <audio id="tlb" preload="auto"></audio>
@@ -1496,7 +1501,7 @@ html.sva .svb:not(.go){opacity:0;transform:scale(.5)}
 <div class="par"><img class="kb" id="hhi" src="kaaba.webp" alt="Close-up of the Kaaba and its gold-embroidered Kiswah" width="1000" height="1250" fetchpriority="high"></div>
 <canvas id="pc" aria-hidden="true"></canvas>
 <div class="top">
-<img class="lg" src="logo.webp" alt="" width="50" height="50">
+<video class="lg mzspin" poster="logo.webp" muted loop playsinline preload="metadata" disablepictureinpicture width="50" height="50" aria-hidden="true" tabindex="-1"></video>
 <div class="bn"><b class="brand shine">MEEZAB E RAHEMAT</b><span data-t="tag">Haj · Umrah · Ziyarat Tours</span></div>
 <button class="ib" id="sndb" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><g class="son"><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></g><g class="soff" style="display:none"><path d="M16 9l6 6M22 9l-6 6"/></g></svg></button>
 <button class="lp" id="langb" aria-label="Choose language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span id="lcur">EN</span></button>
@@ -1644,7 +1649,7 @@ html.sva .svb:not(.go){opacity:0;transform:scale(.5)}
 </div>
 <div class="tq"><p data-t="slg">Bharosa banaye rakhen, hum tasviro me hi nahi, taklifo me bhi khade milenge</p><small data-t="slg2">Keep your trust in us. We stand with you not only in photographs, but in every hardship too.</small><em data-t="since">Serving pilgrims since 2001 · Founded by Ismail Ayyubi</em></div>
 </section>
-<div class="card pp glowb rv"><div class="row"><img class="lg" src="logo.webp" alt="" width="50" height="50"><b style="font-size:16px">Meezab E Rahemat Haj Umrah and Ziyarat Tours</b></div><span class="mu"><bdi dir="ltr">461/B, Khayaban Nishat Chowk, Motipura, Malegaon</bdi></span><a class="btn g s" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=461/B+Khayaban+Nishat+Chowk+Motipura+Malegaon" data-t="omap">Open map</a><div class="two"><a class="btn d s" target="_blank" rel="noopener" href="https://www.instagram.com/meezab_e_rahemat" data-t="insta">Instagram</a><a class="btn d s" target="_blank" rel="noopener" href="https://www.facebook.com/share/1DHjJFpKRg/" data-t="fbk">Facebook</a></div><a class="web" href="https://www.meezabhajtours.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span><small data-t="web">Website</small><b dir="ltr">www.meezabhajtours.com</b></span></a><p class="foot" style="margin:2px 0 0"><a class="prv" href="privacy.html" target="_blank" rel="noopener" data-t="priv">Privacy policy</a></p></div>
+<div class="card pp glowb rv"><div class="row"><video class="lg mzspin" poster="logo.webp" muted loop playsinline preload="metadata" disablepictureinpicture width="50" height="50" aria-hidden="true" tabindex="-1"></video><b style="font-size:16px">Meezab E Rahemat Haj Umrah and Ziyarat Tours</b></div><span class="mu"><bdi dir="ltr">461/B, Khayaban Nishat Chowk, Motipura, Malegaon</bdi></span><a class="btn g s" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=461/B+Khayaban+Nishat+Chowk+Motipura+Malegaon" data-t="omap">Open map</a><div class="two"><a class="btn d s" target="_blank" rel="noopener" href="https://www.instagram.com/meezab_e_rahemat" data-t="insta">Instagram</a><a class="btn d s" target="_blank" rel="noopener" href="https://www.facebook.com/share/1DHjJFpKRg/" data-t="fbk">Facebook</a></div><a class="web" href="https://www.meezabhajtours.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span><small data-t="web">Website</small><b dir="ltr">www.meezabhajtours.com</b></span></a><p class="foot" style="margin:2px 0 0"><a class="prv" href="privacy.html" target="_blank" rel="noopener" data-t="priv">Privacy policy</a></p></div>
 <div class="card pp rv"><div class="row"><span class="av">IA</span><div><b>Ismail Ayyubi</b><div class="mu" dir="ltr">+91 98235 84669</div></div></div><div class="two"><a class="btn g s" href="tel:+919823584669" data-t="call">Call</a><a class="btn d s" href="https://wa.me/919823584669" target="_blank" rel="noopener" data-t="wa">WhatsApp</a></div></div>
 <div class="card pp rv"><div class="row"><span class="av">SA</span><div><b>Sulait Ayyubi</b><div class="mu" dir="ltr">+91 70384 22399</div></div></div><div class="two"><a class="btn g s" href="tel:+917038422399" data-t="call">Call</a><a class="btn d s" href="https://wa.me/917038422399" target="_blank" rel="noopener" data-t="wa">WhatsApp</a></div></div>
 <div class="card pp rv"><div class="row"><span class="av">BA</span><div><b>Basil Ayyubi</b><div class="mu" dir="ltr">+91 70203 29450</div></div></div><div class="two"><a class="btn g s" href="tel:+917020329450" data-t="call">Call</a><a class="btn d s" href="https://wa.me/917020329450" target="_blank" rel="noopener" data-t="wa">WhatsApp</a></div></div>
@@ -3337,6 +3342,13 @@ const SLOW=(()=>{try{const k=navigator.connection;return !!k&&(!!k.saveData||/(^
  const show=()=>v.classList.add('on');v.addEventListener('playing',show,{once:true});
  const p=v.play();if(p)p.catch(()=>{});
  const sp=$('#spl');if(sp)new MutationObserver(()=>{if(sp.classList.contains('x'))setTimeout(()=>{try{v.pause()}catch(e){}},1000)}).observe(sp,{attributes:true,attributeFilter:['class']})})();
+
+/* v66: rotating logo – plays while visible, still logo on slow data or reduced motion */
+(function(){const vs=[...document.querySelectorAll('video.mzspin')];if(!vs.length||SLOW||RM)return;
+ const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!document.hidden){const q=v.play();if(q)q.catch(()=>{})}else{try{v.pause()}catch(x){}}})):null;
+ vs.forEach(v=>{v.muted=true;v.defaultMuted=true;v.src='logo-spin.mp4';if(io)io.observe(v);else{const q=v.play();if(q)q.catch(()=>{})}});
+ const sl=$('#spl .slogo');if(sl){const q=sl.play();if(q)q.catch(()=>{})}
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)vs.forEach(v=>{try{v.pause()}catch(x){}})});})();
 /* v36: Install + Enter buttons on the opening screen (hidden when the app is already installed) */
 ['en','ur','hi','gu'].forEach(l=>{if(T[l])T[l].spib=(MZI[l]||MZI.en).ib});
 const spCanInst=!mzStandalone()&&!mzInstalled;

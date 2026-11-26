@@ -1,3 +1,5 @@
+VERSION 66 (26 Nov 2026) - Rotating Meezab logo (outer ring turns): big on the opening screen, small in the Home header and on the Contact card. New file logo-spin.mp4 (420 KB). Still logo shows on slow data/offline. Cache meezab-v67.
+
 VERSION 65 (19 Nov 2026) - Hujjaj reviews: play button on own videos moved to bottom-right like the Instagram tiles. Cache meezab-v66.
 
 VERSION 64 (19 Nov 2026) - Videos & Feedback: Hujjaj reviews tiles all the same size (no big first tile); odd last tile centred. Cache meezab-v65.
